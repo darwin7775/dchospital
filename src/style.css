@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .drag-ghost {
+    @apply bg-gray-200 opacity-50;
+  }
+}
